@@ -21,11 +21,10 @@ mantenidas en paralelo en ausencia de un VCS):
 |---|---|
 | `Voludi2` | Referenciado por `ProjectGroup1.groupproj` → parece ser **la variante activa/actual**. |
 | `Voludi` | Iteración anterior a Voludi2. |
-| `VoludIA` | Variante centrada en IA. |
-| `VoludAI` | Otra variante centrada en IA (nombre muy similar a `VoludIA`, revisar cuál es la vigente). |
 
-Cada variante tiene su propio `.artwork` (`VoludAI.Artwork/`, `VoludIA.Artwork/`,
-`Voludi.Artwork/`, `Voludi2.Artwork/`), `.res`, `.deployproj` e `.identcache`.
+
+https://github.com/miteruel/voludi/raw/refs/heads/main/voludi/bin/Voludi.aab
+
 Otros sub-proyectos independientes menores:
 
 - `AudioRecPlay/` — proyecto de prueba de grabación/reproducción de audio (tiene su propio `readme.md`).
