@@ -23,7 +23,8 @@ mantenidas en paralelo en ausencia de un VCS):
 | `Voludi` | Iteración anterior a Voludi2. |
 
 
-https://github.com/miteruel/voludi/raw/refs/heads/main/voludi/bin/Voludi.apk
+
+https://github.com/miteruel/voludi/raw/refs/heads/main/Voludi.apk
 
 
 Otros sub-proyectos independientes menores:
